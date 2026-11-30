@@ -1,0 +1,11 @@
+{
+  "status": "experimental",
+  "training_run": "ingredient_strength_20261122_160257",
+  "reported_from": "author-provided validation-curve screenshots",
+  "validation_map50_approximate": 0.65,
+  "validation_map50_95_approximate": 0.35,
+  "exact_metrics_csv_included": false,
+  "held_out_test_metrics_available": false,
+  "ocr_custom_training_performed": false,
+  "end_to_end_accuracy_measured": false
+}

@@ -1,0 +1,17 @@
+{
+  "train": {
+    "images": 86,
+    "ingredient_boxes": 153,
+    "strength_boxes": 103
+  },
+  "val": {
+    "images": 17,
+    "ingredient_boxes": 21,
+    "strength_boxes": 22
+  },
+  "test": {
+    "images": 18,
+    "ingredient_boxes": 24,
+    "strength_boxes": 22
+  }
+}
